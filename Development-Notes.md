@@ -14,3 +14,6 @@ setup(
     include_dirs=[numpy.get_include()]
 )
 ```
+
+# Cython for Numpy
+[cython for numpy](https://cython.readthedocs.io/en/latest/src/userguide/numpy_tutorial.html)
