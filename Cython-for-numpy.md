@@ -1,1 +1,0 @@
-https://cython.readthedocs.io/en/latest/src/userguide/numpy_tutorial.html
